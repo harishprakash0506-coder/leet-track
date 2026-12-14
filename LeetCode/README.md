@@ -6,9 +6,9 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 29 |
-| **Easy** | 21 (72%) |
-| **Medium** | 8 (28%) |
+| **Total Solved** | 30 |
+| **Easy** | 22 (73%) |
+| **Medium** | 8 (27%) |
 | **Hard** | 0 (0%) |
 | **Current Streak** | 🔥 1 days |
 | **Longest Streak** | 🏆 3 days |
@@ -16,7 +16,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 ### Languages
 
 - **Java**: 24 problems
-- **MySQL**: 3 problems
+- **MySQL**: 4 problems
 - **C**: 2 problems
 
 ### Recent Submissions
@@ -25,7 +25,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 - ✔ **[1908 - Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products)** (Easy) - *Solved in MySQL*
 - ✔ **[0584 - Find Customer Referee](https://leetcode.com/problems/find-customer-referee)** (Easy) - *Solved in MySQL*
 - ✔ **[0596 - Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students)** (Easy) - *Solved in MySQL*
-- ✔ **[0643 - Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i)** (Easy) - *Solved in Java*
+- ✔ **[0620 - Not Boring Movies](https://leetcode.com/problems/not-boring-movies)** (Easy) - *Solved in MySQL*
 
 
 *README updated automatically by LeetTrack Pro.*
