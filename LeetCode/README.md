@@ -6,9 +6,9 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 48 |
-| **Easy** | 40 (83%) |
-| **Medium** | 8 (17%) |
+| **Total Solved** | 49 |
+| **Easy** | 40 (82%) |
+| **Medium** | 9 (18%) |
 | **Hard** | 0 (0%) |
 | **Current Streak** | 🔥 1 days |
 | **Longest Streak** | 🏆 5 days |
@@ -16,7 +16,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 ### Languages
 
 - **Java**: 24 problems
-- **Python**: 14 problems
+- **Python**: 15 problems
 - **MySQL**: 8 problems
 - **C**: 2 problems
 
@@ -26,7 +26,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 - ✔ **[0874 - Backspace String Compare](https://leetcode.com/problems/backspace-string-compare)** (Easy) - *Solved in Python*
 - ✔ **[1960 - Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram)** (Easy) - *Solved in Python*
 - ✔ **[0389 - Find the Difference](https://leetcode.com/problems/find-the-difference)** (Easy) - *Solved in Python*
-- ✔ **[3468 - Find the Encrypted String](https://leetcode.com/problems/find-the-encrypted-string)** (Easy) - *Solved in Python*
+- ✔ **[1961 - Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars)** (Medium) - *Solved in Python*
 
 
 *README updated automatically by LeetTrack Pro.*
