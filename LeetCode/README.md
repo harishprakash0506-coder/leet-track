@@ -6,27 +6,27 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 
 | Metric | Details |
 | :--- | :--- |
-| **Total Solved** | 44 |
-| **Easy** | 36 (82%) |
-| **Medium** | 8 (18%) |
+| **Total Solved** | 46 |
+| **Easy** | 38 (83%) |
+| **Medium** | 8 (17%) |
 | **Hard** | 0 (0%) |
-| **Current Streak** | 🔥 5 days |
+| **Current Streak** | 🔥 1 days |
 | **Longest Streak** | 🏆 5 days |
 
 ### Languages
 
 - **Java**: 24 problems
-- **Python**: 10 problems
+- **Python**: 12 problems
 - **MySQL**: 8 problems
 - **C**: 2 problems
 
 ### Recent Submissions
 
+- ✔ **[1781 - Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent)** (Easy) - *Solved in Python*
+- ✔ **[0874 - Backspace String Compare](https://leetcode.com/problems/backspace-string-compare)** (Easy) - *Solved in Python*
 - ✔ **[3468 - Find the Encrypted String](https://leetcode.com/problems/find-the-encrypted-string)** (Easy) - *Solved in Python*
 - ✔ **[2128 - Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word)** (Easy) - *Solved in Python*
 - ✔ **[1944 - Truncate Sentence](https://leetcode.com/problems/truncate-sentence)** (Easy) - *Solved in Python*
-- ✔ **[0782 - Jewels and Stones](https://leetcode.com/problems/jewels-and-stones)** (Easy) - *Solved in Python*
-- ✔ **[1205 - Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address)** (Easy) - *Solved in Python*
 
 
 *README updated automatically by LeetTrack Pro.*
