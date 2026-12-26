@@ -10,7 +10,7 @@ Maintain your LeetCode journey synced automatically using [LeetTrack Pro](https:
 | **Easy** | 43 (81%) |
 | **Medium** | 10 (19%) |
 | **Hard** | 0 (0%) |
-| **Current Streak** | 🔥 4 days |
+| **Current Streak** | 🔥 1 days |
 | **Longest Streak** | 🏆 5 days |
 
 ### Languages
